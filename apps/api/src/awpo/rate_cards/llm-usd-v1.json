@@ -1,0 +1,31 @@
+{
+  "version": "llm-usd-v1",
+  "description": "Local modeled USD pricing per 1,000 input/output tokens. Synthetic placeholder rates for mock models; never billed invoice guarantees.",
+  "models": {
+    "mock-deterministic-v1": {
+      "input_per_1k_usd": "0.001000",
+      "output_per_1k_usd": "0.002000",
+      "synthetic": true
+    },
+    "mock-large-v1": {
+      "input_per_1k_usd": "0.005000",
+      "output_per_1k_usd": "0.015000",
+      "synthetic": true
+    },
+    "gpt-4o-mini": {
+      "input_per_1k_usd": "0.000150",
+      "output_per_1k_usd": "0.000600",
+      "synthetic": false
+    },
+    "gpt-3.5-turbo": {
+      "input_per_1k_usd": "0.000500",
+      "output_per_1k_usd": "0.001500",
+      "synthetic": false
+    },
+    "gpt-4o": {
+      "input_per_1k_usd": "0.002500",
+      "output_per_1k_usd": "0.010000",
+      "synthetic": false
+    }
+  }
+}
